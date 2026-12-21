@@ -1,20 +1,17 @@
-import Encryption from "@/components/main/Encryption";
-import Footer from "@/components/main/Footer";
-import Hero from "@/components/main/Hero";
-import Project from "@/components/main/Project";
-import Skills from "@/components/main/Skills";
-import Image from "next/image";
+import Hero from "@/components/site/Hero";
+import Work from "@/components/site/Work";
+import About from "@/components/site/About";
+import Experience from "@/components/site/Experience";
+import Contact from "@/components/site/Contact";
 
 export default function Home() {
   return (
-    <main className="h-full w-full">
-      <div className="flex flex-col  gap-20 ">
-        <Hero />
-        <Skills />
-        <Encryption />
-        <Project />
-        
-      </div>
+    <main>
+      <Hero />
+      <Work />
+      <About />
+      <Experience />
+      <Contact />
     </main>
   );
 }
