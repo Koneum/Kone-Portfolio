@@ -2,6 +2,9 @@
   "name": "koneporfolio",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": "26.x"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -24,7 +27,7 @@
     "@babel/plugin-transform-typescript": "7.19.3",
     "@react-three/drei": "^9.102.6",
     "@react-three/fiber": "^8.16.0",
-    "@types/node": "^20.12.5",
+    "@types/node": "^26",
     "@types/nodemailer": "^8.0.2",
     "@types/react": "^18",
     "@types/react-dom": "^18",
